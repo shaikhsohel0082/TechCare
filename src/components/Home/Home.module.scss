@@ -1,0 +1,40 @@
+.home {
+  margin: 0;
+  background: #f6f7f8 0% 0% no-repeat padding-box;
+  padding: 18px;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+.mainContent {
+  margin-top: 41px;
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+}
+.patientContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.loading{
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  .loaderText{
+    font: normal normal 800 24px/33px Manrope;
+  }
+}
+.errorText{
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font: normal normal 800 24px/33px Manrope;
+}

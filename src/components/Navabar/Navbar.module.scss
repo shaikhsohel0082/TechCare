@@ -1,0 +1,72 @@
+.nav {
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border-radius: 70px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  margin-left: 32px;
+}
+.drLogo {
+  border: 50%;
+  img {
+    height: 44px;
+    width: 44px;
+  }
+}
+.drName {
+  text-align: left;
+  font: normal normal bold 14px/19px Manrope;
+  letter-spacing: 0px;
+  color: #072635;
+  opacity: 1;
+}
+.drDesignation {
+  text-align: left;
+  font: normal normal normal 14px/19px Manrope;
+  letter-spacing: 0px;
+  color: #707070;
+  opacity: 1;
+  display: block;
+}
+.setting {
+  margin-right: 12px;
+}
+.right {
+  margin-right: 32px;
+}
+.verticleLine {
+  width: 1px;
+  height: 44px;
+  border: 1px solid #f6f7f8;
+}
+.middle {
+  display: flex;
+  justify-content: center;
+}
+.menu {
+  text-decoration: none;
+  list-style: none;
+  li,
+  div {
+    display: inline;
+  }
+  cursor: default;
+}
+.menuWrapper {
+  font: normal normal bold 14px/19px Manrope;
+  letter-spacing: 0px;
+  color: #072635;
+  opacity: 1;
+  margin-right: 40px;
+  display: flex;
+  align-items: center;
+  padding: 11px;
+}
+.activeMenu {
+  background: #01f0d0 0% 0% no-repeat padding-box;
+  border-radius: 41px;
+  opacity: 1;
+}

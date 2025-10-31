@@ -1,0 +1,55 @@
+.patientWrapper {
+  background: #ffffff 0% 0% no-repeat padding-box;
+  border-radius: 16px;
+  opacity: 1;
+  max-height: 740px;
+  padding-bottom: 32px;
+  .patientImg {
+    margin: 0 84px 0 83px;
+    padding-top: 32px;
+  }
+  .patientName {
+    font: normal normal 800 24px/33px Manrope;
+    letter-spacing: 0px;
+    color: #072635;
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .showAllBtn {
+    background: #01f0d0 0% 0% no-repeat padding-box;
+    border-radius: 41px;
+    opacity: 1;
+    font: normal normal bold 14px/19px Manrope;
+    letter-spacing: 0px;
+    color: #072635;
+    opacity: 1;
+    width: 220px;
+    height: 41px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    cursor: pointer;
+  }
+}
+.patientDetails {
+  display: flex;
+  align-items: center;
+  .title {
+    font: normal normal medium 14px/19px Manrope;
+    letter-spacing: 0px;
+    color: #072635;
+    text-transform: capitalize;
+    opacity: 1;
+  }
+  .value {
+    display: block;
+    font: normal normal bold 14px/19px Manrope;
+    letter-spacing: 0px;
+    color: #072635;
+    text-transform: capitalize;
+    opacity: 1;
+  }
+}
